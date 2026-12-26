@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="383" viewBox="0 0 960 383" font-family="Helvetica Neue, Arial, sans-serif"><title>May 17 and 18, 2026. The noon model flagged the first day and missed the second.</title>
+<rect x="0" y="0" width="960" height="383" fill="#092f32" rx="16"/>
+<text x="33" y="43" font-size="17" fill="#7fe3be" font-weight="700" text-anchor="start">04    /    TWO CONSECUTIVE GREEN DAYS</text>
+<text x="33" y="86" font-size="34" fill="#f7fcfa" font-weight="700" text-anchor="start">One alert, one missed day</text>
+<text x="33" y="125" font-size="21" fill="#b8d7d3" font-weight="400" text-anchor="start">Noon score two days ahead   ·   Alert threshold 45.1% (rounded)</text>
+<text x="34" y="189" font-size="22" fill="#f7fcfa" font-weight="600" text-anchor="start">May 17</text>
+<text x="34" y="216" font-size="18" fill="#b8d7d3" font-weight="400" text-anchor="start">Score 48.9%</text>
+<rect x="176" y="167" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="196" y="199" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="222" y="167" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="242" y="199" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="268" y="167" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="288" y="199" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="314" y="167" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="334" y="199" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="360" y="167" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="380" y="199" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="406" y="167" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="426" y="199" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="452" y="167" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="472" y="199" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="498" y="167" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="518" y="199" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="544" y="167" width="41" height="49" fill="#426367" rx="5"/>
+<text x="564" y="199" font-size="24" fill="#f7fcfa" font-weight="600" text-anchor="middle">+</text>
+<rect x="590" y="167" width="41" height="49" fill="#426367" rx="5"/>
+<text x="610" y="199" font-size="24" fill="#f7fcfa" font-weight="600" text-anchor="middle">+</text>
+<rect x="636" y="167" width="41" height="49" fill="#426367" rx="5"/>
+<text x="656" y="199" font-size="24" fill="#f7fcfa" font-weight="600" text-anchor="middle">+</text>
+<rect x="682" y="167" width="41" height="49" fill="#426367" rx="5"/>
+<text x="702" y="199" font-size="24" fill="#f7fcfa" font-weight="600" text-anchor="middle">+</text>
+<text x="760" y="189" font-size="23" fill="#7fe3be" font-weight="700" text-anchor="start">Hit</text>
+<text x="760" y="216" font-size="19" fill="#f7fcfa" font-weight="400" text-anchor="start">120 min below 0</text>
+<text x="34" y="276" font-size="22" fill="#f7fcfa" font-weight="600" text-anchor="start">May 18</text>
+<text x="34" y="303" font-size="18" fill="#b8d7d3" font-weight="400" text-anchor="start">Score 15.7%</text>
+<rect x="176" y="254" width="41" height="49" fill="#426367" rx="5"/>
+<text x="196" y="286" font-size="24" fill="#f7fcfa" font-weight="600" text-anchor="middle">+</text>
+<rect x="222" y="254" width="41" height="49" fill="#426367" rx="5"/>
+<text x="242" y="286" font-size="24" fill="#f7fcfa" font-weight="600" text-anchor="middle">+</text>
+<rect x="268" y="254" width="41" height="49" fill="#426367" rx="5"/>
+<text x="288" y="286" font-size="24" fill="#f7fcfa" font-weight="600" text-anchor="middle">+</text>
+<rect x="314" y="254" width="41" height="49" fill="#426367" rx="5"/>
+<text x="334" y="286" font-size="24" fill="#f7fcfa" font-weight="600" text-anchor="middle">+</text>
+<rect x="360" y="254" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="380" y="286" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="406" y="254" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="426" y="286" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="452" y="254" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="472" y="286" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="498" y="254" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="518" y="286" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="544" y="254" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="564" y="286" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="590" y="254" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="610" y="286" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="636" y="254" width="41" height="49" fill="#7fe3be" rx="5"/>
+<text x="656" y="286" font-size="24" fill="#092f32" font-weight="600" text-anchor="middle">−</text>
+<rect x="682" y="254" width="41" height="49" fill="#426367" rx="5"/>
+<text x="702" y="286" font-size="24" fill="#f7fcfa" font-weight="600" text-anchor="middle">+</text>
+<text x="760" y="276" font-size="23" fill="#ffb48f" font-weight="700" text-anchor="start">Miss</text>
+<text x="760" y="303" font-size="19" fill="#f7fcfa" font-weight="400" text-anchor="start">105 min below 0</text>
+<text x="176" y="342" font-size="17" fill="#b8d7d3" font-weight="500" text-anchor="middle">11:00</text>
+<text x="360" y="342" font-size="17" fill="#b8d7d3" font-weight="500" text-anchor="middle">12:00</text>
+<text x="544" y="342" font-size="17" fill="#b8d7d3" font-weight="500" text-anchor="middle">13:00</text>
+<text x="728" y="342" font-size="17" fill="#b8d7d3" font-weight="500" text-anchor="middle">14:00</text>
+<text x="35" y="342" font-size="17" fill="#b8d7d3" font-weight="600" text-anchor="start">KST</text>
+</svg>

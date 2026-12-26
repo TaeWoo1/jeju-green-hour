@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" font-family="Helvetica Neue, Arial, sans-serif"><title>Of 345 evaluated days, 39 hits, 8 false alarms, 17 misses and 281 correct rejections.</title>
+<rect x="0" y="0" width="960" height="400" fill="#f1f6f5" rx="16"/>
+<text x="32" y="42" font-size="17" fill="#007865" font-weight="700" text-anchor="start">03    /    NOON FORECAST     •     345 DAYS</text>
+<text x="32" y="86" font-size="33" fill="#10373b" font-weight="700" text-anchor="start">What happened after an alert?</text>
+<text x="270" y="141" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Green Day</text>
+<text x="485" y="141" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Other day</text>
+<text x="34" y="212" font-size="21" fill="#10373b" font-weight="600" text-anchor="start">Alert</text>
+<text x="34" y="317" font-size="21" fill="#10373b" font-weight="600" text-anchor="start">No alert</text>
+<rect x="167" y="156" width="207" height="97" fill="#007865" rx="8"/>
+<text x="270" y="203" font-size="36" fill="#f7fcfa" font-weight="700" text-anchor="middle">39</text>
+<text x="270" y="232" font-size="18" fill="#f7fcfa" font-weight="500" text-anchor="middle">Hits</text>
+<rect x="382" y="156" width="207" height="97" fill="#fbe6d9" rx="8"/>
+<text x="485" y="203" font-size="36" fill="#ab4621" font-weight="700" text-anchor="middle">8</text>
+<text x="485" y="232" font-size="18" fill="#ab4621" font-weight="500" text-anchor="middle">False alarms</text>
+<rect x="167" y="261" width="207" height="97" fill="#fbe6d9" rx="8"/>
+<text x="270" y="308" font-size="36" fill="#ab4621" font-weight="700" text-anchor="middle">17</text>
+<text x="270" y="337" font-size="18" fill="#ab4621" font-weight="500" text-anchor="middle">Misses</text>
+<rect x="382" y="261" width="207" height="97" fill="#dceae8" rx="8"/>
+<text x="485" y="308" font-size="36" fill="#10373b" font-weight="700" text-anchor="middle">281</text>
+<text x="485" y="337" font-size="18" fill="#10373b" font-weight="500" text-anchor="middle">Correct rejections</text>
+<text x="648" y="158" font-size="16" fill="#486569" font-weight="700" text-anchor="start">PRECISION</text>
+<text x="648" y="200" font-size="38" fill="#007865" font-weight="700" text-anchor="start">83.0%</text>
+<text x="648" y="229" font-size="20" fill="#10373b" font-weight="400" text-anchor="start">39 of 47 alerts were hits</text>
+<text x="648" y="270" font-size="16" fill="#486569" font-weight="700" text-anchor="start">RECALL</text>
+<text x="648" y="312" font-size="38" fill="#007865" font-weight="700" text-anchor="start">69.6%</text>
+<text x="648" y="341" font-size="20" fill="#10373b" font-weight="400" text-anchor="start">39 of 56 events caught</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="416" viewBox="0 0 960 416" font-family="Helvetica Neue, Arial, sans-serif"><title>Share of observed days with at least four negative midday intervals, by calendar month.</title>
+<rect x="0" y="0" width="960" height="416" fill="#f1f6f5" rx="16"/>
+<text x="34" y="41" font-size="17" fill="#007865" font-weight="700" text-anchor="start">02    /    SEASONALITY</text>
+<text x="34" y="85" font-size="33" fill="#10373b" font-weight="700" text-anchor="start">How often did a day qualify?</text>
+<text x="34" y="118" font-size="21" fill="#486569" font-weight="400" text-anchor="start">Months pooled across years   ·   Green Days / observed days</text>
+<rect x="44.0" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="44.0" y="284.8709677419355" width="48" height="26.129032258064516" fill="#70959b" rx="4"/>
+<text x="68.0" y="272.8709677419355" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">10%</text>
+<text x="68.0" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Jan</text>
+<text x="68.0" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">6/62</text>
+<rect x="118.75" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="118.75" y="243.5" width="48" height="67.5" fill="#70959b" rx="4"/>
+<text x="142.75" y="231.5" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">25%</text>
+<text x="142.75" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Feb</text>
+<text x="142.75" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">14/56</text>
+<rect x="193.5" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="193.5" y="180.3548387096774" width="48" height="130.6451612903226" fill="#007865" rx="4"/>
+<text x="217.5" y="168.3548387096774" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">48%</text>
+<text x="217.5" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Mar</text>
+<text x="217.5" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">30/62</text>
+<rect x="268.25" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="268.25" y="212.0" width="48" height="99.0" fill="#007865" rx="4"/>
+<text x="292.25" y="200.0" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">37%</text>
+<text x="292.25" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Apr</text>
+<text x="292.25" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">22/60</text>
+<rect x="343.0" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="343.0" y="225.5" width="48" height="85.5" fill="#007865" rx="4"/>
+<text x="367.0" y="213.5" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">32%</text>
+<text x="367.0" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">May</text>
+<text x="367.0" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">19/60</text>
+<rect x="417.75" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="417.75" y="289.0232558139535" width="48" height="21.976744186046513" fill="#70959b" rx="4"/>
+<text x="441.75" y="277.0232558139535" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">8%</text>
+<text x="441.75" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Jun</text>
+<text x="441.75" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">7/86</text>
+<rect x="492.5" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="492.5" y="299.2608695652174" width="48" height="11.739130434782608" fill="#70959b" rx="4"/>
+<text x="516.5" y="287.2608695652174" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">4%</text>
+<text x="516.5" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Jul</text>
+<text x="516.5" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">4/92</text>
+<rect x="567.25" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="567.25" y="308.0652173913044" width="48" height="2.934782608695652" fill="#70959b" rx="4"/>
+<text x="591.25" y="296.0652173913044" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">1%</text>
+<text x="591.25" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Aug</text>
+<text x="591.25" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">1/92</text>
+<rect x="642.0" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<text x="666.0" y="299.0" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">0%</text>
+<text x="666.0" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Sep</text>
+<text x="666.0" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">0/89</text>
+<rect x="716.75" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="716.75" y="273.258064516129" width="48" height="37.74193548387096" fill="#70959b" rx="4"/>
+<text x="740.75" y="261.258064516129" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">14%</text>
+<text x="740.75" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Oct</text>
+<text x="740.75" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">13/93</text>
+<rect x="791.5" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="791.5" y="278.0" width="48" height="33.0" fill="#70959b" rx="4"/>
+<text x="815.5" y="266.0" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">12%</text>
+<text x="815.5" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Nov</text>
+<text x="815.5" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">11/90</text>
+<rect x="866.25" y="311" width="48" height="1" fill="#ccdeda" rx="0"/>
+<rect x="866.25" y="300.875" width="48" height="10.125" fill="#70959b" rx="4"/>
+<text x="890.25" y="288.875" font-size="19" fill="#10373b" font-weight="600" text-anchor="middle">4%</text>
+<text x="890.25" y="343" font-size="20" fill="#10373b" font-weight="600" text-anchor="middle">Dec</text>
+<text x="890.25" y="373" font-size="16" fill="#486569" font-weight="400" text-anchor="middle">3/80</text>
+</svg>
